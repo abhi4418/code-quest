@@ -1,7 +1,7 @@
 import {User} from "@/models/User";
 import {UserInfo} from "@/models/UserInfo";
 
-import bcrypt from "bcrypt";
+import bcrypt from "bcryptjs";
 import dbConnect from '@/utils/dbConnect';
 
 export async function POST(req) {

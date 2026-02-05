@@ -16,11 +16,11 @@ const page = () => {
   ];
 
   const users = [
-    { name: "Sumit Shandillya", rating: 1290, attended: 15 },
-    { name: "Sumit Shandillya", rating: 1290, attended: 15 },
-    { name: "Sumit Shandillya", rating: 1290, attended: 15 },
-    { name: "Sumit Shandillya", rating: 1290, attended: 15 },
-    { name: "Sumit Shandillya", rating: 1290, attended: 15 },
+    { name: "Alka", rating: 1290, attended: 15 },
+    { name: "Alka", rating: 1290, attended: 15 },
+    { name: "Alka", rating: 1290, attended: 15 },
+    { name: "Alka", rating: 1290, attended: 15 },
+    { name: "Alka", rating: 1290, attended: 15 },
   ];
 
   return (

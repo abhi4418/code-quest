@@ -4,6 +4,7 @@ import { signIn } from "next-auth/react";
 import Link from "next/link";
 
 export default function LoginPage() {
+  const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loginInProgress, setLoginInProgress] = useState(false);
@@ -17,7 +18,7 @@ export default function LoginPage() {
 
     const response = await fetch("/api/register", {
       method: "POST",
-      body: JSON.stringify({ email, password }),
+      body: JSON.stringify({ username, email, password }),
       headers: { "Content-Type": "application/json" },
     });
 
@@ -59,6 +60,20 @@ export default function LoginPage() {
         className="block mx-auto w-full max-w-[400px] px-2"
         onSubmit={isLogin ? handleLogin : handleRegister}
       >
+        {!isLogin && (
+          <div className="mb-4">
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Username"
+              value={username}
+              disabled={loginInProgress}
+              onChange={(ev) => setUsername(ev.target.value)}
+              className="shadow-md p-4 bg-light-2 rounded-xl w-full sm:text-sm"
+            />
+          </div>
+        )}
         <div className="mb-4">
           <input
             type="email"

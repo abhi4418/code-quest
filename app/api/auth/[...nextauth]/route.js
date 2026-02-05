@@ -1,6 +1,6 @@
 import clientPromise from "@/lib/mongoConnect";
 import {UserInfo} from "@/models/UserInfo";
-import bcrypt from "bcrypt";
+import bcrypt from "bcryptjs";
 import dbConnect from '@/utils/dbConnect';
 import {User} from '@/models/User';
 import NextAuth, {getServerSession} from "next-auth";
